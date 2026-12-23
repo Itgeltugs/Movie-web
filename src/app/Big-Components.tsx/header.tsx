@@ -6,7 +6,7 @@ import { Clapperboard } from "lucide-react";
 export const Header = () => {
   return (
     <header className="flex justify-between">
-      <div>
+      <div className="flex justify-between w-full">
         <div className="flex items-center gap-[8]">
           <a href="/">
             <div className="bg-[#9F0712] p-[8] flex items-center justify-center rounded-[10px] max-w-[38] max-h-[38]">
