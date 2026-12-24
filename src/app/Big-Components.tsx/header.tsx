@@ -3,16 +3,17 @@
 import { ThemeChanger } from "@/components/themechanger";
 import { ScanLine } from "lucide-react";
 import { Clapperboard } from "lucide-react";
+import Link from "next/link";
 export const Header = () => {
   return (
     <header className="flex justify-between">
       <div className="flex justify-between w-full">
         <div className="flex items-center gap-[8]">
-          <a href="/">
+          <Link href="/">
             <div className="bg-[#9F0712] p-[8] flex items-center justify-center rounded-[10px] max-w-[38] max-h-[38]">
               <Clapperboard size={22} color="white" />
             </div>
-          </a>
+          </Link>
           <h2 className="text-[24px] font-bold">Box Office</h2>
         </div>
         <div className="flex items-center gap-[16]">
